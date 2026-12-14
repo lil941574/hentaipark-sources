@@ -1,0 +1,276 @@
+{
+  "name": "Hentai-Park 扩展站点仓库",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "4khd",
+      "name": "4KHD",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "4KHD 高清写真图集。",
+      "file": "4khd.js"
+    },
+    {
+      "key": "badnews",
+      "name": "Bad.news",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "adult",
+      "description": "Bad.news 视频内容浏览与搜索。",
+      "file": "badnews.js"
+    },
+    {
+      "key": "bilifun",
+      "name": "Bili影院",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "adult",
+      "description": "Bili-Fun 视频，支持分页、搜索、HLS 播放和原站播放。",
+      "file": "bilifun.js"
+    },
+    {
+      "key": "coserslove",
+      "name": "Cosers爱",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "Cosers爱 Cosplay 写真图集，支持分页浏览和搜索。",
+      "file": "coserslove.js"
+    },
+    {
+      "key": "cosxive",
+      "name": "CosXive",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "CosXive 公开 Cosplay 短视频排行、趋势与新着。",
+      "file": "cosxive.js"
+    },
+    {
+      "key": "e621",
+      "name": "E621",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "illustration",
+      "description": "E621 图片标签搜索源，仅展示静态图片作品。",
+      "file": "e621.js"
+    },
+    {
+      "key": "erohere",
+      "name": "Erohere",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "Erohere 公开图集，支持随机推荐、最新列表和搜索。",
+      "file": "erohere.js"
+    },
+    {
+      "key": "erome",
+      "name": "Erome",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "Erome 公开相册浏览与搜索。",
+      "file": "erome.js"
+    },
+    {
+      "key": "erorank",
+      "name": "EroRank",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "Twitter 视频排行榜浏览与播放。",
+      "file": "erorank.js"
+    },
+    {
+      "key": "fapello",
+      "name": "Fapello",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "Fapello 公开图集浏览与搜索。",
+      "file": "fapello.js"
+    },
+    {
+      "key": "gameossip",
+      "name": "Gameossip",
+      "version": "0.0.2",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "doujin",
+      "description": "ComiXHub 漫画浏览、搜索、章节与分页图片阅读。",
+      "file": "gameossip.js"
+    },
+    {
+      "key": "hstream",
+      "name": "HStream",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "anime",
+      "description": "HStream 里番视频，支持搜索和原站播放。",
+      "file": "hstream.js"
+    },
+    {
+      "key": "jinricp",
+      "name": "JinriCP",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "description": "JinriCP 录播目录，按文件夹选集读取 m3u8。",
+      "file": "jinricp.js"
+    },
+    {
+      "key": "kbj",
+      "name": "KBJ.im",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "description": "KBJ.im 韩国主播录播。",
+      "file": "kbj.js"
+    },
+    {
+      "key": "koreanbj_org",
+      "name": "KoreanBJ",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "description": "KoreanBJ.org 主播录播，使用 WordPress 公开接口浏览和搜索。",
+      "file": "koreanbj_org.js"
+    },
+    {
+      "key": "openverse",
+      "name": "Openverse壁纸",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "Openverse 开放授权图片搜索预览源，保留作者和原始出处。",
+      "file": "openverse.js"
+    },
+    {
+      "key": "pandalive",
+      "name": "PandaLive",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "live",
+      "description": "PandaLive 直播目录，按文件夹选集读取 m3u8。",
+      "file": "pandalive.js"
+    },
+    {
+      "key": "pornavhd",
+      "name": "PornAVHD",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "jav",
+      "description": "PornAVHD 视频浏览、搜索与原站播放。",
+      "file": "pornavhd.js"
+    },
+    {
+      "key": "porntv",
+      "name": "PornTV",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "adult",
+      "description": "PornTV 视频浏览、搜索与原站播放。",
+      "file": "porntv.js"
+    },
+    {
+      "key": "sexbjcam",
+      "name": "SexBJCam",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "description": "SexBJCam 主播录播，支持最新、热门和搜索。",
+      "file": "sexbjcam.js"
+    },
+    {
+      "key": "sexkbj",
+      "name": "SexKBJ",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "description": "SexKBJ 韩国主播录播。",
+      "file": "sexkbj.js"
+    },
+    {
+      "key": "shenshi",
+      "name": "91绅士",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "91绅士图集浏览与搜索。",
+      "file": "shenshi.js"
+    },
+    {
+      "key": "tokar",
+      "name": "Tokar",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "Tokar 图集浏览与搜索。",
+      "file": "tokar.js"
+    },
+    {
+      "key": "twitthub",
+      "name": "TwitHub",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "TwitHub 公开 Twitter 短视频，支持分页、搜索和短时播放线路。",
+      "file": "twitthub.js"
+    },
+    {
+      "key": "twixive",
+      "name": "Twixive",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "Twixive 公开 Twitter 短视频排行、趋势与新着。",
+      "file": "twixive.js"
+    },
+    {
+      "key": "xiaohuangniao",
+      "name": "小黄鸟",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "小黄鸟公开 Twitter 短视频，支持热门、最新和关键词搜索。",
+      "file": "xiaohuangniao.js"
+    },
+    {
+      "key": "wnacg",
+      "name": "绅士漫画",
+      "version": "0.0.10",
+      "type": "comic",
+      "category": "doujin",
+      "file": "wnacg.js",
+      "description": "汉化漫画与图集，支持多话合集和自动切换线路",
+      "minAppVersion": "0.9.2"
+    }
+  ]
+}
